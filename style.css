@@ -1,0 +1,146 @@
+:root {
+  --bg: #0f0f0f;
+  --card: #181818;
+  --text: #ffffff;
+  --muted: #a1a1aa;
+
+  --pink: #ff5c8a;
+  --blue: #4cc9f0;
+  --yellow: #facc15;
+  --green: #22c55e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* NAVBAR */
+.navbar {
+  padding: 1.5rem 3rem;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 900;
+}
+
+.logo span {
+  color: var(--pink);
+}
+
+/* BLOG HEADER */
+.blog-header {
+  padding: 3rem 3rem 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.Tech { background: var(--blue); }
+.Design { background: var(--yellow); color: black; }
+.AI { background: var(--green); }
+.Startup { background: var(--pink); }
+
+.blog-header h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.meta {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* COVER IMAGE */
+.cover img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  margin: 2rem 0;
+}
+
+/* BLOG CONTENT */
+.content {
+  max-width: 900px;
+  margin: auto;
+  padding: 0 3rem 4rem;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.content h2 {
+  margin: 2.5rem 0 1rem;
+  font-size: 1.6rem;
+}
+
+.content p {
+  margin-bottom: 1.2rem;
+  color: #e5e5e5;
+}
+
+/* FOOTER CTA */
+.footer-cta {
+  background: var(--card);
+  padding: 3rem;
+  text-align: center;
+}
+
+.footer-cta h2 {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.footer-cta p {
+  margin: 0.8rem 0 1.5rem;
+  color: var(--muted);
+}
+
+.footer-cta button {
+  background: var(--pink);
+  border: none;
+  padding: 0.8rem 1.8rem;
+  border-radius: 999px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .blog-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .blog-header,
+  .content {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
