@@ -16,3 +16,4 @@ Designed to match a high-contrast editorial blog theme.
 - JavaScript
 
 ## LIVE DEMO
+https://gargi-155.github.io/blog-detail-ui/
